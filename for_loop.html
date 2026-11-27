@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Compound Interest For Loop</title>
+        <style>
+            table {
+                border-collapse: collapse;
+            }
+            thead {
+                background-color: tan;
+            }
+            tr {
+                border: 1px solid red ;
+            }
+           .oddrow {
+                background-color: olive;
+            }
+        </style>
+        <script>
+            var originalAmount;
+            var interest;
+            var years;
+            var deposit;
+            originalAmount=1000.00;
+            interest=0.05;
+            
+            deposit=0;
+            document.writeln("<table border='1'><caption>Calculating Compound Interest</caption><thead><tr><th>Year</th><th>Amount on Deposit</th></tr></thead><tbody>");
+            for(years=1;years<=10;++years){
+                deposit=originalAmount*(Math.pow((1+interest),years));
+                if(years%2==0){
+                document.writeln("<tr class='oddrow'><td>" + years + "</td><td>" + deposit.toFixed(2) + "</td></tr>");
+                }
+                else{
+                document.writeln("<tr><td>" + years + "</td><td>" + deposit.toFixed(2) + "</td></tr>");
+                }
+            }
+            document.writeln("</tbody></table>");
+        </script>
+    </head>
+</html>

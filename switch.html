@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Switch multiple-selection Statement</title>
+        <script type="text/javascript">
+            var headValue,listStyleValue,choice;
+            choice=window.prompt("Enter 1(numbered),2(lettered),3(roman numbered)");
+            switch(choice){
+                case "1":
+                    headValue="Numbered List";
+                    listStyleValue="decimal";
+                    break;
+                case "2":
+                    headValue="Lettered List";
+                    listStyleValue="upper-alpha";
+                    break;
+                case "3":
+                    headValue="Romman Numbered List";
+                    listStyleValue="upper-roman";
+                    break;
+                default:
+                    headValue="No entered choice.";
+                    listStyleValue="lower-alpha";
+            }
+            document.writeln("<h1>" + headValue + "</h1><ol style='list-style-type:"+ listStyleValue + ";'><li>" + 
+                "List item 1 </li><li>List item 2</li><li>List item 3</li></ol>");
+        </script>
+    </head>
+</html>

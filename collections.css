@@ -1,0 +1,13 @@
+li {
+ list-style-type: none;
+ display: inline;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: darkblue;
+}

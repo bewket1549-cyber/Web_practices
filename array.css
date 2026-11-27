@@ -1,0 +1,21 @@
+thead  {
+    background-color: aquamarine;
+    color: brown;
+    font-style: oblique;
+}
+
+table {
+    border: 1px inset tomato;
+    border-collapse: collapse;
+}
+
+h1 {
+    color: blueviolet;
+    text-align: center;
+    text-decoration: underline;
+}
+
+h2, caption {
+    font-style: italic;
+    color: rgb(226, 130, 40);
+}

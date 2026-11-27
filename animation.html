@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Image Animation</title>
+        <style type="text/css">
+            img {
+                position: relative;
+                animation-name: imgmove;
+                animation-timing-function: ease-out;
+                animation-duration: 20s;
+                animation-delay: 2s;
+                animation-iteration-count: 3;
+                animation-direction: alternate;
+                margin-top: 5em;
+                margin-left: 8em;
+                /*animation-play-state: paused/running;*/
+                /*the animation must specify in vendor prefix like the keyframes rule.*/
+            }
+            @-webkit-keyframes imgmove {
+            0% {opacity: 0; left: 50px; top: 0px;}
+            25%{opacity: 1; left: 0px; top: 50px;}
+            50%{opacity: 0; left: 50px; top: 100px;}
+            75%{opacity: 1; left: 100px; top: 50px;}
+            100%{opacity: 0; left: 50px; top: 0px;}
+            }
+            @-moz-keyframes imgmove {
+            0% {opacity: 0; left: 50px; top: 0px;}
+            25%{opacity: 1; left: 0px; top: 50px;}
+            50%{opacity: 0; left: 50px; top: 100px;}
+            75%{opacity: 1; left: 100px; top: 50px;}
+            100%{opacity: 0; left: 50px; top: 0px;}
+            }
+            @keyframes imgmove {
+            0% {opacity: 0; left: 50px; top: 0px;}
+            25%{opacity: 1; left: 0px; top: 50px;}
+            50%{opacity: 0; left: 50px; top: 100px;}
+            75%{opacity: 1; left: 100px; top: 50px;}
+            100%{opacity: 0; left: 50px; top: 0px;}
+            }
+        </style>
+    </head>
+    <body>
+        <p><img src="031.jpg" alt="The image is not found!" width: 5%; height="50px"></p>
+    </body>
+</html>

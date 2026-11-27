@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Random Image Generator</title>
+        <style type="text/css">
+            img {
+                width: 10%;
+                height: 50px;
+                margin: 3px;
+            }
+            li {
+                display: inline;
+            }
+           thead {
+            background-color: tomato;
+           }
+           table {
+            border: 1px solid red;
+            border-collapse: collapse;
+           }
+           #rollDice {
+            background-color: rgba(25, 164, 223, 0.756);
+           }
+        </style>
+        <script type="text/javascript">
+            var die1;
+            var die2;
+            var die3;
+            var die4,die5,die6;
+            var f1=0,f2=0,f3=0,f4=0,f5=0,f6=0;
+            function start(){
+                var button=document.getElementById("rollDice");
+                button.addEventListener("click",rollDice,false);
+                die1=document.getElementById("i1");
+                die2=document.getElementById("i2");
+                die3=document.getElementById("i3");
+                die4=document.getElementById("i4");
+                die5=document.getElementById("i5");
+                die6=document.getElementById("i6");
+            }
+            function rollDice() 
+            {
+            for(var i=0;i<12;i++){
+
+                setImage(die1);
+                setImage(die2);
+                setImage(die3);
+                setImage(die4);
+                setImage(die5);
+                setImage(die6);
+            }
+            update();
+            }
+            
+            function setImage(img)
+            {
+                var iValue=Math.floor(1+ Math.random()*6);
+                switch(iValue)
+                {
+                    case 1:
+                        ++f1;
+                    break;
+                    case 2:
+                        ++f2;
+                    break;
+                    case 3:
+                        ++f3;
+                    break;
+                    case 4:
+                        ++f4;
+                    break;
+                    case 5:
+                        ++f5;
+                    break;
+                    case 6:
+                        ++f6;
+                    break;
+                }
+                img.setAttribute("src" , "d" + iValue + ".png");
+            }
+            function update(){
+
+                var table=document.getElementById("tableDiv");
+
+                table.innerHTML="<table border='1'><caption>Die Rolling Frequencies</caption><thead><tr><th>Face</th><th>Frequencies</th><th>Percent</th></tr></thead><tbody>" +
+                "<tr><td>1</td><td>" + f1 + "</td><td>"+ ((f1/(f1+f2+f3+f4+f5+f6))*100).toFixed(2) + "</td></tr>"+
+                "<tr><td>2</td><td>" + f2 + "</td><td>"+ ((f2/(f1+f2+f3+f4+f5+f6))*100).toFixed(2) + "</td></tr>"+
+                "<tr><td>3</td><td>" + f3 + "</td><td>"+ ((f3/(f1+f2+f3+f4+f5+f6))*100).toFixed(2) + "</td></tr>"+
+                "<tr><td>4</td><td>" + f4 + "</td><td>"+ ((f4/(f1+f2+f3+f4+f5+f6))*100).toFixed(2) + "</td></tr>"+
+                "<tr><td>5</td><td>" + f5 + "</td><td>"+ ((f5/(f1+f2+f3+f4+f5+f6))*100).toFixed(2) + "</td></tr>"+
+                "<tr><td>6</td><td>" + f6 + "</td><td>"+ ((f6/(f1+f2+f3+f4+f5+f6))*100).toFixed(2) + "</td></tr></tbody></table>";
+            }
+
+            window.addEventListener("load",start,false);
+
+        </script>
+    </head>
+    <body>
+        <ol>
+                <li><img id="i1" src="" alt="d1 image is not found"></li>
+                <li><img id="i2" src="" alt="d2 image is not found"></li>
+                <li><img id="i3" src="" alt="d3 image is not found"></li>
+                <li><img id="i4" src="" alt="d4 image is not found"></li>
+                <li><img id="i5" src="" alt="d5 image is not found"></li>
+                <li><img id="i6" src="" alt="d6 image is not found"></li>
+        </ol>
+        <div id="tableDiv"></div>
+        <form action="#" >
+            <input type="button" id="rollDice" value="Roll Dice">
+        </form>
+        
+    </body>
+</html>

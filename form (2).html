@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Form sample</title>
+    </head>
+    <body>
+        <h2>Feedback Form</h2>
+        <p>Please fill out this form to help us improve our site.</p>
+        <form action="http://mailto:bdemo000@gmail.com" method="post">
+
+            <label for="">Name: <input type="text" size="4" maxlength="6">
+            </label>
+            <br><label for="">Comments: <br><textarea name="" rows="5" cols="36" placeholder="Enter comments here."></textarea></label>
+            <br>
+            <label for="">E-mail Address: <input type="email" size="5" maxlength="10"></label>
+            <br><Strong>Things you liked:</Strong><br>
+            <label for="">Site design <input type="checkbox" name="things" value="">
+             Links 
+             <input type="checkbox" name="things" value="">
+             Ease of use 
+             <input type="checkbox" name="things" value="">
+             Images 
+             <input checked type="checkbox" name="things" value="">
+             Source of code 
+             <input type="checkbox" name="things" value="">
+            </label>
+            <p>
+                <strong>How did you get our site ?:<br></strong>
+                <label for="">Search engine<input type="radio" name="way" value=""></label>
+                <label for="">Links from another site <input type="radio" name="way" value=""></label>
+                <label for="">Deitel.com Website <input type="radio" name="way" value=""></label>
+                <label for="">Refernce in abook <input type="radio" name="way" value=""></label>
+                <label for="">Other <input type="radio" name="way" value="" checked></label>
+            </p>
+            <p>Rate our site:
+                <select name="choice" id="" > 
+                    <option value="Amazing">Amazing</option>
+                    <option value="10">10</option>
+                    <option value="8" selected>8</option>
+                    <option value="6">6</option>
+                    <option value="4">4</option>
+                    <option value="2">2</option>
+                    <option value="Awfull">Awfull</option>
+                </select>
+            </p>
+            <p>
+                <input type="submit" name="" value="Send">
+                <input type="reset" name="" value="Clear">
+            </p>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Linear gradient</title>
+        <style type="text/css">
+            div {
+                width: 25%;
+                height: 6em;
+                border: 1px dashed gold;
+                text-align: center;
+                padding-top: 2.5em;
+                margin: 1em;
+            }
+            .ver {
+                background: -webkit-gradient(linear, center top , center bottom,color-stop(15%,plum), color-stop(50%, purple), color-stop( 75%, green));
+                background: -moz-linear-gradient(top center, plum 15%,purple 50%,green 75%);
+                background: linear-gradient(to top, rgb(12, 68, 152) 15%, purple 50%,green 75%);
+            }
+            .hor {
+                background: -webkit-gradient(linear, left top,right top,color-stop(15%,plum), color-stop(50%, purple), color-stop( 75%, green));
+                background: -moz-linear-gradient(90deg,plum 15%, purple 50%,green 75%);
+                background: linear-gradient(to right,rgb(213, 81, 37) 15%, purple 50%,green 75%);
+            }
+        .diag {
+            background: -webkit-gradient(linear,left top,right bottom,color-stop(15%, purple),color-stop( 50%,green),color-stop(75%,black));
+            background: -moz-linear-gradient(top left,plum 15%, purple 50%,green 75%);
+            background: linear-gradient(to top left,plum 15%, purple 50%,green 75%);     
+         }
+        </style>
+    </head>
+    <body>
+        <h2>Demo for Vertical, Horizontal and Diagonal Linear Gradients</h2>
+        <div class="ver">Vertical linear gradient</div>
+        <div class="hor">Horizontal linear gradient</div>
+        <div class="diag">Diagonal linear gradient</div>
+    </body>
+</html>

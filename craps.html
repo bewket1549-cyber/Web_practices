@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Craps game/audio prob</title>
+        <style type="text/css">
+            .pointBox {
+                width: 50%;
+                height: 150px;
+                border: 1px ridge #3a0fd7;
+                
+            }
+
+            img {
+                margin-right: 3px;
+                margin-left: 10px;
+                margin-top: 10px;
+            }
+
+            input {
+                background-color: #0b92ebc5;
+            }
+        </style>
+        <script type="text/javascript">
+            var die1;
+            var die2;
+            var die3;
+            var die4;
+            var stat;
+
+            var value1;
+            var value2;
+            var iValue;
+
+            var playStat;
+            var rollStat;
+            var sound;
+
+                function start()
+                {
+
+                    rollStat=document.getElementById("rollButton");
+                    playStat=document.getElementById("playButton");
+                    stat=document.getElementById("status");
+                    sound=document.getElementById("audio");
+
+                    playStat.addEventListener("click",startPlay,false);
+                    rollStat.addEventListener("click",startPlay,false);
+
+                    die1=document.getElementById("im1");
+                    die2=document.getElementById("im2");
+                    die3=document.getElementById("im3");
+                    die4=document.getElementById("im4");
+
+                    sound.addEventListener("ended",show,false);
+
+
+                }
+                function show(){}
+
+                function startPlay()
+                {
+                     value1=setImage(die3);
+                     value2=setImage(die4);
+
+                    playStatus(value1,value2);
+                }
+
+                function setImage(image)
+                {
+                    iValue=Math.floor(1+ Math.random()*6);
+
+                    image.setAttribute("src","d" + iValue + ".png");
+
+                    return iValue;
+                }
+
+                function playStatus(x,y)
+                {
+
+                    var sum=0;
+                    sum=x + y;
+
+                    switch(sum)
+                    {
+                        case 7:
+                        case 11:
+                        stat.innerHTML="The player wins! Click Play to play again.";
+                        playStat.disabled=false;
+                        rollStat.disabled=true;
+
+                        break;
+
+                        case 2:
+                        case 3:
+                        case 12:
+
+                        stat.innerHTML="The player loses! Click Play to play again";
+                        playStat.disabled=false;
+                        rollStat.disabled=true;
+
+                        break;
+
+                        case 4: case 5: case 6: case 8: case 9: case 10:
+
+                            stat.innerHTML="Roll again! ";
+                            rollStat.disabled=false;
+                            playStat.disabled=true;
+                            die1.setAttribute("src","d" + x + ".png");
+                            die2.setAttribute("src","d" + y + ".png");
+
+                            rollAgain();
+                    }
+
+                }
+
+                function rollAgain()
+                {
+                    rollStat.disabled=false;
+                    start();
+                   
+                }
+
+                
+
+                window.addEventListener("load",start,false);
+                
+                var vid=document.getElementById("video"); 
+                vid.innerHTML="<video controls> <source src='craps.html' type='video/mp4'> " + 
+                 "<source src='craps.webm' type='video/webm'>The video not found!</video> ";
+
+;
+        </script>
+    </head>
+    <body>
+        <p><a href="../HTML/Timnit_Welday_-_Wenani_(Official_Video)___Ethiopian_Tigrigna_Music.mp4" id="video">Click here for a short video explaining the basic Craps rule.</a></p>
+
+        <p class="pointBox" >Point is: <br>
+           <img src="d.png" id="im1" alt="" width="45%" height="50px">
+           <img src="d.png" id="im2" alt="" width="45%" height="50px"> 
+        </p>
+
+        <p class="pointBox" >
+           <img src="" id="im3" alt=""  width="45%" height="50px">
+           <img src="" id="im4" alt=""  width="45%" height="50px"> 
+        </p>
+
+        <p><form action="#">
+            <input type="button" id="playButton" value="Play"> 
+            <input type="button" id="rollButton" value="Roll" disabled="">
+        </form>
+        </p>
+        <p id="status"></p>
+
+        <p><audio id="audio" preload="auto">
+            <source src="Mulubrhan Fisseha - Mekelle Shikor _ መቐለ ሽኮር_Custom transcoding_Audio-only output.MP3" type="audio/MP3">
+            <source src="Mulubrhan Fisseha - Mekelle Shikor _ መቐለ ሽኮር_Custom transcoding_Audio-only output.MP3" type="audio/ogg">
+            <source src="Mulubrhan Fisseha - Mekelle Shikor _ መቐለ ሽኮር_Custom transcoding_Audio-only output.MP3" type="audio/x-wav">
+        Browser does not support audio tag!</audio>
+        </p>
+        
+    </body>
+</html>

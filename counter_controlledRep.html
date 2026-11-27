@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Counter-controlled Repetition</title>
+        <script type="text/javascript">
+            var total=0;
+            var average=0;
+            var grade,counter=0,gradeValue;
+            while(counter<10){
+                grade=parseFloat(window.prompt("Enter the " + (counter+1) + " grade value ","0"));
+                if(isNaN(grade)){
+                    window.alert("Please enter Integer number!");
+                    grade=parseFloat(window.prompt("Enter the " + (counter+1) + " value ","0"));
+                 
+                }
+                gradeValue=grade;
+                total+=gradeValue;
+                counter++;
+            }
+            average=total/10;
+            document.writeln("<h1>The average grade is </h1>" + average);
+        </script>
+    </head>
+    <body>
+    </body>
+</html>

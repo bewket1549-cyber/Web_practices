@@ -1,0 +1,52 @@
+input[type="text"] 
+{
+    width: 250px;
+}
+
+input[type="button"]{font-weight: 500;}
+
+div {
+    font-weight: bolder;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    width: 200px;
+    border: 1px inset greenyellow;
+}
+
+span{ width: 100px; display: inline-block; margin-left: 5px;}
+
+a{
+    width: 50px;
+}
+
+li:first-child {
+    border-top: 1px solid red;
+}
+
+li:last-child{
+    border-bottom: 1px solid red;
+}
+
+li:nth-child(even) {
+    background-color: cadetblue;
+}
+
+li:nth-child(odd) {
+    background-color: cornflowerblue;
+}
+
+input[value="Delete"]{
+    background-color: rgb(255, 0, 0);
+}
+
+input[value="Edit"] {
+    background-color: rgb(168, 203, 30);
+}
+
+input[value="Save"]{background-color: green;}
+input[id="clear"]{background-color: darkred;}

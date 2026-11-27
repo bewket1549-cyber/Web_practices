@@ -1,0 +1,25 @@
+.sixImg img {
+    width: 70px;
+    height: 100px;
+}
+
+ #bigImg {
+ width: 180px;
+ height: 310px;
+ float: left;
+ border: 1px groove darkblue;
+ margin-right: 3px;
+}
+
+#bigger {
+    width: 0;
+    height: 0;
+}
+.sixImg{
+    width: 150px;
+    float: left;
+    height: 310px;
+    border: 1px groove darkblue;
+    padding-top: 2.5px;
+    padding-left: 5.5px;
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Dropdown Menu</title>
+        <style type="text/css">
+            nav {
+                border: .1ex ridge brown;
+                width: 5em;
+                background-color: brown;
+                text-align: center;
+                margin-left: 2em;
+                font-weight: bold;
+                height: 1.5em;
+            }
+            ul {
+                
+                display: none;
+                list-style: none;
+                background-color: aliceblue;
+                margin: 0;
+                padding: 0;
+            }
+            li {
+                width: 5em;
+                border: .1ex ridge navy; 
+            }
+            nav:hover ul {
+                display: block;
+            }
+            li:hover {
+                background-color: aquamarine;
+            }
+            a {
+                text-decoration: none;
+                color: black;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Drop down Menu Demo</h1>
+        <nav>
+            Menu <ul>
+                <li>Home</li>
+                <li>News</li>
+                <li><a href="#">Articles</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>

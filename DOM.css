@@ -1,0 +1,15 @@
+div {
+    margin-top: 3px;
+}
+
+input[type='button'] {
+width: 130px;
+}
+
+.highlighted {
+    background-color: yellow;
+}
+
+h5 {
+    text-align: center;
+}

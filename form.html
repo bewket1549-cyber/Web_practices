@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Regidtration form</title>
+    </head>
+    <body>
+
+        <h1>Registration Form</h1>
+        <p>Please fill in all fields and click Register</p>
+
+        <form action="form.php" method="post" >
+        <h2>User Information</h2>
+        <div><label for="">First name: <input type="text" name="fname"></label></div>
+        <br><div><label for="">Last name: <input type="text" name="lname"></label></div>
+        <br><div><label for="">Email:  <input type="email" name="email" placeholder="name@domain.com" required></label></div>
+        <br><div><label for="">Phone: <input type="tel" name="phone" placeholder="(+251) 910 203040" required></label></div>
+
+        <h2>Publications</h2>
+        <p>Which book would you like information about?</p>
+
+        <select name="book">
+            <option value="Internet and WWW How to Program">Internet and WWW How to Program</option>
+            <option >C++ How to Program</option>
+            <option >Java How to Program</option>
+            <option selected>Visual Basic How to Program</option>
+        </select>
+
+        <h2>Operating System</h2>
+        <p>Which operating system do you use?</p>
+        <div><input type="radio" name="os" value="Windows">Windows 
+             <input name="os" type="radio" value="Mac OS X">Mac OS X 
+             <input type="radio" name="os" value="Linux">Linux 
+             <input type="radio" name="os" value="other">Other</div>
+        
+        <br><div><input type="submit" value="Register" name="submit"></div>
+        </form>
+
+    </body>
+</html>

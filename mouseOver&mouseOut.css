@@ -1,0 +1,15 @@
+div {
+    width: 50%;
+    border: 1px dashed Teal;
+}
+
+li {
+    list-style-type: none;
+    display: inline-block;
+    margin-right: 7px;
+}
+
+img {
+    width: 100px;
+    height: 120px;
+}

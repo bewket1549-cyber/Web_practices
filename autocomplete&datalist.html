@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>autocomplete&datalist </title>
+    </head>
+    <body> 
+        <h4>Autocomplete attribute and datalist element form example</h4>
+        <p>This form demonstrates HTML5 autocomplte attribute and the datalist element.</p>
+        <form action="" method="post" autocomplete="on">
+            <p>
+                <label for="">First name: <input type="text" name="name" id="fname"></label>
+            </p>
+            <p>
+                <label for="">Last name: <input type="text" name="name" id="lname"></label>
+            </p>
+            <p>
+                <label for="">Email: <input type="email" name="address" id="email" placeholder="name@domain.con" required></label>
+            </p>
+            <p>
+                <label for="">Birth Month: <input type="text" list="months" name="born" id="birth" placeholder="select a month"></label>
+            </p>
+            <P>
+                <LABEL>age: <input type="text" autocomplete="off"></LABEL>
+            </P>
+            <p>
+                <datalist id="months">
+                    <option value="september"></option>
+                    <option value="october"></option>
+                    <option value="november"></option>
+                    <option value="december"></option>
+                    <option value="january"></option>
+                    <option value="february"></option>
+                    <option value="march"></option>
+                    <option value="april"></option>
+                    <option value="may"></option>
+                    <option value="june"></option>
+                    <option value="july"></option>
+                    <option value="august"></option>
+                </datalist>
+            </p>
+            <p>
+                <input type="submit" name="sebmitted" value="send" formnovalidate>
+                <input type="reset" name="cleared" id="">
+            </p>
+        </form>
+    </body>
+</html>

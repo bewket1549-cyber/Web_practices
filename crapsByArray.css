@@ -1,0 +1,38 @@
+li {
+    display: inline;
+    margin-left: 2px;
+}
+
+img {
+    width: 10%;
+    height: 50px;
+}
+
+#roll {
+    background-color: rgba(0, 110, 255, 0.421);
+    margin: 3px;
+    font-weight: bold;
+    border-radius: 5px;
+    position: absolute;
+    top: 500px;
+}
+#roll:hover {
+    background-color: green;
+    color: white;
+}
+caption {
+    text-align: center;
+    color: rgba(0, 100, 255,1);
+    font-style: italic;
+}
+table {
+    border: 1px groove rgb(48, 207, 26);
+    border-collapse: collapse;
+    margin-left: 25%;
+    position: absolute;
+    top: 500px;
+    text-align: center;
+}
+thead {
+    background-color: rgb(146, 116, 116);
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Flexible box layout & :nth child selectors</title>
+        <style type="text/css">
+           
+            div div {
+                width: 15%;
+                height: 200px;
+                border: 1px ridge red;
+                border-radius: 10px;
+                text-align: justify;
+                overflow: hidden;
+                box-shadow: 4px 4px 2px red;
+                float: left;
+                padding: 10px;
+                background-color: aquamarine;
+                display: -webkit-box;
+                transition: 1s ease;
+                margin: 10px -10px 10px 0px;
+            }
+           div div:hover {
+                width: 18%;
+                overflow: scroll;
+            }
+            div:nth-child(1):hover {
+                background-color: brown;
+            }
+            div:nth-child(2):hover {
+                background-color: rgb(40, 174, 31);
+            }
+            div:nth-child(3):hover {
+                background-color: rgb(114, 42, 165);
+            }
+            div:nth-child(4):hover {
+                background-color: rgb(42, 116, 165);
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <div><p>GoodProgramming Practices call attention to techniques that
+51 will help you produce programs that areclearer, more
+52 understandableand more maintainable.oodProgramming Practices call attention to techniques that
+51 will help you produce programs that areclearer,oodProgramming Practices call attention to techniques that
+51 will help you produce programs that areclearer,</p></div>
+<div> <p>Error-Prevention Tipscontainsuggestions for exposingbugs
+55 andremoving them fromyour programs; manydescribe aspects of
+56 programmingthat prevent bugs from gettingintoprograms in
+57 thefirst place.</p></div>
+<div><p>Common ProgrammingErrors point outthe errorsthat students
+60 tend to make frequently. These Common Programming Errors reduce
+61 thelikelihoodthatyou'll make the same mistakes.</p></div>
+<div><p>Software EngineeringObservations
+63 highlight architectural and design issues that affectthe
+64 construction of software systems,especially large-scale
+65 systems.</p></div>
+        </div>
+    </body>
+</html>

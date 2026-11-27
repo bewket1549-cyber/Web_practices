@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Random Number Generator</title>
+        <style type="text/css">
+            ol {
+                margin: 0;}
+                li{
+                display: inline ;
+                margin-right: 10px;
+            }
+        </style>
+        <script type="text/javascript">
+            document.writeln("<div> Random Numbers: </div><ol>");
+                for(var i=1;i<=30;i++){
+                    document.writeln("<li>" + Math.floor(1+Math.random()*6)) + "</li>";
+                }
+                document.write("</ol>");
+        </script>
+    </head>
+</html>

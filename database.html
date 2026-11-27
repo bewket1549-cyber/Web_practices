@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Sample of database query</title>
+        
+    </head>
+    <body>
+        <h1>Quering a MySql database.</h1>
+        <form action="database.php" method="post">
+            <div>
+                Select a field to display:
+                <select name="select" >
+                    <option selected>*</option>
+                    <option>ISBN</option>
+                    <option>Title</option>
+                    <option>EditionNumber</option>
+                    <option>CopyRight</option>
+                </select>
+            </div>
+            <p><input type="submit" value="Send Query"></p>
+        </form>
+    </body>
+</html>

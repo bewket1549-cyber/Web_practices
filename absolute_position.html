@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Absolute position </title>
+        <style>
+            .back {
+                position: absolute;
+                color: hwb(0 0% 0%);
+                top: 120px;
+                left: 150px;
+                z-index: 1;
+            }
+            .mid {
+                position: absolute;
+                color: rgb(10, 246, 10);
+                top: 120px;
+                left: 150px;
+                z-index: 2;
+            }
+            .fore {
+                position: absolute;
+                color: blue;
+                top: 120px;
+                left: 150px;
+                z-index: 3;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Absolute position and z-index property demo</h1>
+        <h3 class="back">Background</h3>
+        <h3 class="mid">Middle</h3>
+        <h3 class="fore">Foreground</h3>
+    </body>
+</html>

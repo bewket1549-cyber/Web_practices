@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Programmer defined function</title>
+        <script type="text/javascript"> 
+        var x=parseFloat(window.prompt("Enter the number: "));
+
+            document.writeln("<p> the square of " + x +" is </p>" + square(x));
+                function square(y){
+                    return y*y;
+                }
+                function maximum(x,y,z){
+                    return Math.max(x,Math.max(y,z));
+                }
+        var a=parseFloat(window.prompt("Enter the second number: "));
+        var b=parseFloat(window.prompt("Enter the third number: "));
+        document.writeln("<p> the maximum of "+  square(x) + " , " + a +" and " + b + " is</p> " +maximum(square(x),a,b));
+            
+        </script>
+    </head>
+</html>
